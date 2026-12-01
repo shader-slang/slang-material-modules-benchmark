@@ -1,2 +1,2 @@
-Move the slangc multiple-source-files test into slang-test and remove tools/slangc-test (#14675)
-39a0d13e0c83ad5fa5eaf2d10c0b338ea038266f
+Validate array chunk size in readArrayChunk (#14796)
+d1e043f56df51cbc5b8d574eaf590c74e8326f26
