@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796193140488,
+  "lastUpdate": 1796252189730,
   "repoUrl": "https://github.com/shader-slang/slang-material-modules-benchmark",
   "entries": {
     "Benchmark": [
@@ -149052,6 +149052,63 @@ window.BENCHMARK_DATA = {
           {
             "name": "precompilation : dxil",
             "value": 1137.8406250000003,
+            "unit": "milliseconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "SLANGWIN10X64-1$@nvidia.com",
+            "name": "unknown"
+          },
+          "committer": {
+            "email": "SLANGWIN10X64-1$@nvidia.com",
+            "name": "unknown"
+          },
+          "distinct": true,
+          "id": "61f55e330c7347f4b7e3693ee9158b60fd9c11c9",
+          "message": "Update SPIRV for VulkanSDK release Dec 2026 (#14805)\n\nhttps://github.com/shader-slang/slang/commit/1421807c7af740a27b2ff69ec66bf9812f76f753",
+          "timestamp": "2026-12-02T14:56:09-08:00",
+          "tree_id": "89f3ed379315949a0420169557ac7cdadfff5179",
+          "url": "https://github.com/shader-slang/slang-material-modules-benchmark/commit/61f55e330c7347f4b7e3693ee9158b60fd9c11c9"
+        },
+        "date": 1796252179972,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "closesthit : mono : dxil",
+            "value": 3233.6931250000002,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "anyhit : mono : dxil",
+            "value": 883.5256250000002,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "shadow : mono : dxil",
+            "value": 870.769375,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "closesthit : module : dxil",
+            "value": 3215.2593749999996,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "anyhit : module : dxil",
+            "value": 903.0374999999999,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "shadow : module : dxil",
+            "value": 880.2899999999998,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "precompilation : dxil",
+            "value": 1140.44875,
             "unit": "milliseconds"
           }
         ]
