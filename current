@@ -1,2 +1,2 @@
-Validate array chunk size in readArrayChunk (#14796)
-d1e043f56df51cbc5b8d574eaf590c74e8326f26
+Enable SLANG_IGNORE_ABORT_MSG by default (#14804)
+58de4a3cc2d5f35ef8c10436842c7df93a3740fd
