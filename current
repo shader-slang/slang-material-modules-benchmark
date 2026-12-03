@@ -1,2 +1,2 @@
-Check the backend that each tested API needs in CI (#14824)
-33aff9dafb25263f6910fa97dc6fa778efb4fb35
+Update SM 6.10 vector InterlockedAccumulate emission for new DXC signature (#13532)
+2cce5d213fa58ffe76336bd99a29a209e4ad1843
