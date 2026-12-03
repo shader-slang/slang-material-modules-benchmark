@@ -1,2 +1,2 @@
-Update SM 6.10 vector InterlockedAccumulate emission for new DXC signature (#13532)
-2cce5d213fa58ffe76336bd99a29a209e4ad1843
+Diagnose interface default initialization during semantic checking (#14792)
+27821ad94ac23e2e947096f25da7a43951797b85
