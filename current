@@ -1,2 +1,2 @@
-Access class fields through the class reference (#14809)
-f09b2bbfeff510b91e174abf012431b7acc32970
+Run the fp8 tests on the SM80+ CI tier (#14838)
+79180b4257743714ef249654b5a862e429e28fce
