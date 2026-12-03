@@ -1,37 +1,37 @@
 [
     {
         "name": "closesthit : mono : dxil",
-        "value": 1803.795,
+        "value": 1788.6831250000002,
         "unit": "milliseconds"
     },
     {
         "name": "anyhit : mono : dxil",
-        "value": 559.485,
+        "value": 523.9024999999999,
         "unit": "milliseconds"
     },
     {
         "name": "shadow : mono : dxil",
-        "value": 525.186875,
+        "value": 526.0568750000001,
         "unit": "milliseconds"
     },
     {
         "name": "closesthit : module : dxil",
-        "value": 1775.491875,
+        "value": 1773.325625,
         "unit": "milliseconds"
     },
     {
         "name": "anyhit : module : dxil",
-        "value": 522.529375,
+        "value": 522.109375,
         "unit": "milliseconds"
     },
     {
         "name": "shadow : module : dxil",
-        "value": 521.86,
+        "value": 524.44625,
         "unit": "milliseconds"
     },
     {
         "name": "precompilation : dxil",
-        "value": 678.175625,
+        "value": 675.235,
         "unit": "milliseconds"
     }
 ]
