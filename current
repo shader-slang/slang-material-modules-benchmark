@@ -1,2 +1,2 @@
-Run the fp8 tests on the SM80+ CI tier (#14838)
-79180b4257743714ef249654b5a862e429e28fce
+Report CRT failures on stderr in every module with SLANG_IGNORE_ABORT_MSG (#14799)
+c927437d0e70bbb422301807ab82c740d5f0977b
