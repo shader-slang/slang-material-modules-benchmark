@@ -1,2 +1,2 @@
-Report CRT failures on stderr in every module with SLANG_IGNORE_ABORT_MSG (#14799)
-c927437d0e70bbb422301807ab82c740d5f0977b
+Reject managed types in native signatures and fix by-value and self-referential DLL signatures (#14679)
+8b48d3bb6a05bac5f5aed06f9f4623c2de7bd45e
