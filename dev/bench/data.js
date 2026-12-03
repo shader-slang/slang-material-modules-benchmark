@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796256456106,
+  "lastUpdate": 1796277772538,
   "repoUrl": "https://github.com/shader-slang/slang-material-modules-benchmark",
   "entries": {
     "Benchmark": [
@@ -149166,6 +149166,63 @@ window.BENCHMARK_DATA = {
           {
             "name": "precompilation : dxil",
             "value": 671.7337499999999,
+            "unit": "milliseconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "SLANGWIN10X64-1$@nvidia.com",
+            "name": "unknown"
+          },
+          "committer": {
+            "email": "SLANGWIN10X64-1$@nvidia.com",
+            "name": "unknown"
+          },
+          "distinct": true,
+          "id": "d9a1e22f1da4bc8d331e3566b09dbe6d48758f48",
+          "message": "Update SM 6.10 vector InterlockedAccumulate emission for new DXC signature (#13532)\n\nhttps://github.com/shader-slang/slang/commit/2cce5d213fa58ffe76336bd99a29a209e4ad1843",
+          "timestamp": "2026-12-02T22:02:33-08:00",
+          "tree_id": "4549b6c4d41009bbf6fe6913372b6d28e59ec520",
+          "url": "https://github.com/shader-slang/slang-material-modules-benchmark/commit/d9a1e22f1da4bc8d331e3566b09dbe6d48758f48"
+        },
+        "date": 1796277764289,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "closesthit : mono : dxil",
+            "value": 3072.868125,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "anyhit : mono : dxil",
+            "value": 862.0056250000001,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "shadow : mono : dxil",
+            "value": 864.9443749999999,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "closesthit : module : dxil",
+            "value": 3114.5968749999997,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "anyhit : module : dxil",
+            "value": 911.035625,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "shadow : module : dxil",
+            "value": 896.04,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "precompilation : dxil",
+            "value": 1124.191875,
             "unit": "milliseconds"
           }
         ]
