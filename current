@@ -1,2 +1,2 @@
-Fix unrecognized CodeRabbit config key (#14852)
-ac8247a23c2948b185498e9f84fb710f32bc2f16
+Reduce live RHI devices of slang-test with test-server (#14847)
+c61b2a1a1bb24ee68ab39b8b3aede3f1da81b8a8
