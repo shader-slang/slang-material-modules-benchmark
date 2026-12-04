@@ -1,2 +1,2 @@
-Don't discard the input after an embedded NUL byte in the lexer (#14825)
-75c4ead2fb0c332552a093b91502750316032691
+Do not hold the slang-test global lock while a test runs (#14859)
+7b10f4ee262de0ea384eb0547c1439be2e407128
