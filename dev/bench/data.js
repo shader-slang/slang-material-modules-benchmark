@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796414825289,
+  "lastUpdate": 1796419067210,
   "repoUrl": "https://github.com/shader-slang/slang-material-modules-benchmark",
   "entries": {
     "Benchmark": [
@@ -150021,6 +150021,63 @@ window.BENCHMARK_DATA = {
           {
             "name": "precompilation : dxil",
             "value": 1119.4656249999998,
+            "unit": "milliseconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "SLANGWIN5$@nvidia.com",
+            "name": "unknown"
+          },
+          "committer": {
+            "email": "SLANGWIN5$@nvidia.com",
+            "name": "unknown"
+          },
+          "distinct": true,
+          "id": "595aa26675edfef9b414b79a26c6cddf8196f78a",
+          "message": "Fix leak of LLVM artifacts in emitLLVMForEntryPoints (#14861)\n\nhttps://github.com/shader-slang/slang/commit/c8a93878904afe7d8e3d09c196058a4c6cb406b1",
+          "timestamp": "2026-12-04T13:17:23-08:00",
+          "tree_id": "07eab7232885dd574da02f4b1ec2a1cc37dcecc3",
+          "url": "https://github.com/shader-slang/slang-material-modules-benchmark/commit/595aa26675edfef9b414b79a26c6cddf8196f78a"
+        },
+        "date": 1796419052745,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "closesthit : mono : dxil",
+            "value": 1805.34125,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "anyhit : mono : dxil",
+            "value": 526.1975,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "shadow : mono : dxil",
+            "value": 527.3499999999999,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "closesthit : module : dxil",
+            "value": 1784.128125,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "anyhit : module : dxil",
+            "value": 527.1031249999999,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "shadow : module : dxil",
+            "value": 525.8199999999999,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "precompilation : dxil",
+            "value": 677.9312500000001,
             "unit": "milliseconds"
           }
         ]
