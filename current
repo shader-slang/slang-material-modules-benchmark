@@ -1,2 +1,2 @@
-Do not hold the slang-test global lock while a test runs (#14859)
-7b10f4ee262de0ea384eb0547c1439be2e407128
+Remove stale references to lowerGenerics from documentation (#14784)
+1e0029e3485fed3cfefd9fdcd41e7c639a09dffa
