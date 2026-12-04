@@ -1,2 +1,2 @@
-Reduce live RHI devices of slang-test with test-server (#14847)
-c61b2a1a1bb24ee68ab39b8b3aede3f1da81b8a8
+Don't discard the input after an embedded NUL byte in the lexer (#14825)
+75c4ead2fb0c332552a093b91502750316032691
