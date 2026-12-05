@@ -1,2 +1,2 @@
-Lower the memory of test-server in slang-test (#14881)
-83997b2c3706338c49beed05c6ad53b58d4eaf2a
+Rename the slang-test target macros to TARGETS_<LABEL> (#14880)
+5559aaddbafd1020a617ee72b009d2f3592c9aac
