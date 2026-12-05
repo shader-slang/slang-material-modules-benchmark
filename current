@@ -1,2 +1,2 @@
-Cache the CUDA device in slang-test (#14876)
-e58bf3be4f121f3f88787a1b5dec92d5e6c52000
+Lower the memory of test-server in slang-test (#14881)
+83997b2c3706338c49beed05c6ad53b58d4eaf2a
