@@ -1,2 +1,2 @@
-Declare expression temporaries in a local scope instead of the enclosing struct or module (#14868)
-3024065830519bee5e45a13599ee5a6051edd90b
+Remove the test category feature from slang-test (#14867)
+553d7a50b3fb7286f23e56b86022de16920200e8
