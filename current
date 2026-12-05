@@ -1,2 +1,2 @@
-Choose the slang-test server count from the CPU core count (#14865)
-7f21063f98e99d8f0c4aac7a41703e2e0bad757a
+Declare expression temporaries in a local scope instead of the enclosing struct or module (#14868)
+3024065830519bee5e45a13599ee5a6051edd90b
