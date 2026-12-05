@@ -1,2 +1,2 @@
-Add the test option cache-device=false for tests with large stacks (#14866)
-56102b9981269aa2a8b6ae1d2a75e398a07162a5
+Choose the slang-test server count from the CPU core count (#14865)
+7f21063f98e99d8f0c4aac7a41703e2e0bad757a
