@@ -1,2 +1,2 @@
-Rename the slang-test target macros to TARGETS_<LABEL> (#14880)
-5559aaddbafd1020a617ee72b009d2f3592c9aac
+Use TARGETS_<LABEL> in tests that define a macro for their target (#14883)
+87fa8b17a2d602d47f9fcd7af3c2cdb982607c84
