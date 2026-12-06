@@ -1,2 +1,2 @@
-Use TARGETS_<LABEL> in tests that define a macro for their target (#14883)
-87fa8b17a2d602d47f9fcd7af3c2cdb982607c84
+Lower the device memory that render-test keeps in slang-test (#14884)
+dd5ca459a7c229bce9d1d1938ef9fafe7e484e25
