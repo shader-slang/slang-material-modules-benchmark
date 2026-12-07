@@ -1,2 +1,2 @@
-Lower the device memory that render-test keeps in slang-test (#14884)
-dd5ca459a7c229bce9d1d1938ef9fafe7e484e25
+Add Metal lowering for WavePrefixCountBits (#14762)
+599a3ed703158c682123bed4155a585ee4678090
