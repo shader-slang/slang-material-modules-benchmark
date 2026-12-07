@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796520304176,
+  "lastUpdate": 1796677030106,
   "repoUrl": "https://github.com/shader-slang/slang-material-modules-benchmark",
   "entries": {
     "Benchmark": [
@@ -150591,6 +150591,63 @@ window.BENCHMARK_DATA = {
           {
             "name": "precompilation : dxil",
             "value": 668.4425000000001,
+            "unit": "milliseconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "SLANGWIN10X64-1$@nvidia.com",
+            "name": "unknown"
+          },
+          "committer": {
+            "email": "SLANGWIN10X64-1$@nvidia.com",
+            "name": "unknown"
+          },
+          "distinct": true,
+          "id": "e73076bdc6a82387ffea0eb2f53f08470a72c468",
+          "message": "Add Metal lowering for WavePrefixCountBits (#14762)\n\nhttps://github.com/shader-slang/slang/commit/599a3ed703158c682123bed4155a585ee4678090",
+          "timestamp": "2026-12-07T12:56:52-08:00",
+          "tree_id": "513c9abf98456b3d8cbc204714d35232d390c637",
+          "url": "https://github.com/shader-slang/slang-material-modules-benchmark/commit/e73076bdc6a82387ffea0eb2f53f08470a72c468"
+        },
+        "date": 1796677022460,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "closesthit : mono : dxil",
+            "value": 3050.258125,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "anyhit : mono : dxil",
+            "value": 859.138125,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "shadow : mono : dxil",
+            "value": 861.290625,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "closesthit : module : dxil",
+            "value": 3037.819375,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "anyhit : module : dxil",
+            "value": 864.6531250000002,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "shadow : module : dxil",
+            "value": 864.3249999999999,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "precompilation : dxil",
+            "value": 1132.70875,
             "unit": "milliseconds"
           }
         ]
