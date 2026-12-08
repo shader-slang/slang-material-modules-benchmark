@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796762648649,
+  "lastUpdate": 1796767170083,
   "repoUrl": "https://github.com/shader-slang/slang-material-modules-benchmark",
   "entries": {
     "Benchmark": [
@@ -151275,6 +151275,63 @@ window.BENCHMARK_DATA = {
           {
             "name": "precompilation : dxil",
             "value": 706.4681250000001,
+            "unit": "milliseconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "SLANGWIN10X64-1$@nvidia.com",
+            "name": "unknown"
+          },
+          "committer": {
+            "email": "SLANGWIN10X64-1$@nvidia.com",
+            "name": "unknown"
+          },
+          "distinct": true,
+          "id": "e294698a6062d9f232b0da05eac60a8490b3aff0",
+          "message": "Keep class receivers and input parameters immutable; write fields through any class handle (#14906)\n\nhttps://github.com/shader-slang/slang/commit/361c84ce0f38fc30b71c316a117f77ca2edcc137",
+          "timestamp": "2026-12-08T13:59:03-08:00",
+          "tree_id": "a372391544f64698a53087d0e97182d0ef8d9e89",
+          "url": "https://github.com/shader-slang/slang-material-modules-benchmark/commit/e294698a6062d9f232b0da05eac60a8490b3aff0"
+        },
+        "date": 1796767157186,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "closesthit : mono : dxil",
+            "value": 3062.284375,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "anyhit : mono : dxil",
+            "value": 865.64125,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "shadow : mono : dxil",
+            "value": 865.9831249999999,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "closesthit : module : dxil",
+            "value": 3046.479375,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "anyhit : module : dxil",
+            "value": 865.01,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "shadow : module : dxil",
+            "value": 854.9043750000001,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "precompilation : dxil",
+            "value": 1137.5637500000003,
             "unit": "milliseconds"
           }
         ]
