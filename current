@@ -1,2 +1,2 @@
-Fix upcastSet treating a tuple's name sentinel as an element (#14921)
-816bb9c9c40b74b6cfcc165fe26bdfa5e9721cdc
+Share the declared function type lookup in type-flow (#14919)
+4ea55a9fe88639b1f62d80f4488d5f8d500120ee
