@@ -1,2 +1,2 @@
-Count references to class instances explicitly in the IR (#14831)
-eb1f15491beec5d4f27e3c29acc47470521731de
+Encapsulate the token representation (#14826)
+ad759a8369d69a74b47918645c25fa87adcd9467
