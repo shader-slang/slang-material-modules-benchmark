@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796700991582,
+  "lastUpdate": 1796723522962,
   "repoUrl": "https://github.com/shader-slang/slang-material-modules-benchmark",
   "entries": {
     "Benchmark": [
@@ -150876,6 +150876,63 @@ window.BENCHMARK_DATA = {
           {
             "name": "precompilation : dxil",
             "value": 1128.1031249999999,
+            "unit": "milliseconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "SLANGWIN4$@nvidia.com",
+            "name": "unknown"
+          },
+          "committer": {
+            "email": "SLANGWIN4$@nvidia.com",
+            "name": "unknown"
+          },
+          "distinct": true,
+          "id": "c678f23f53ccbe9cf3e5b591f9f20106b778c3d0",
+          "message": "Fix HLSL CoopMat.GetLength() and enable four SM 6.10 DXIL tests (#14915)\n\nhttps://github.com/shader-slang/slang/commit/e214b1e7b195873d86b5de93467cec51c1d89337",
+          "timestamp": "2026-12-08T01:51:46-08:00",
+          "tree_id": "4bca444ab0925fb5661f9de0639fbd6a4b970460",
+          "url": "https://github.com/shader-slang/slang-material-modules-benchmark/commit/c678f23f53ccbe9cf3e5b591f9f20106b778c3d0"
+        },
+        "date": 1796723514787,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "closesthit : mono : dxil",
+            "value": 1777.5912499999997,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "anyhit : mono : dxil",
+            "value": 524.858125,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "shadow : mono : dxil",
+            "value": 524.974375,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "closesthit : module : dxil",
+            "value": 1765.5199999999998,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "anyhit : module : dxil",
+            "value": 524.10125,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "shadow : module : dxil",
+            "value": 521.734375,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "precompilation : dxil",
+            "value": 673.2906250000001,
             "unit": "milliseconds"
           }
         ]
