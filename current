@@ -1,2 +1,2 @@
-Give an omitted initializer-list element of an intrinsic type its default value (#14914)
-dbc020ec211a295db91e535e9406eae89467bc20
+Keep class receivers and input parameters immutable; write fields through any class handle (#14906)
+361c84ce0f38fc30b71c316a117f77ca2edcc137
