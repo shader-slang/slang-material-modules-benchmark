@@ -1,2 +1,2 @@
-Fix HLSL CoopMat.GetLength() and enable four SM 6.10 DXIL tests (#14915)
-e214b1e7b195873d86b5de93467cec51c1d89337
+Order slang-test tests by id=, then device key, and add id=/wait= options (#14913)
+c93626238f77da2ecf67d8809f8ac55a5126b6ee
