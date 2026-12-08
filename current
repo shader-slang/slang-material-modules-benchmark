@@ -1,2 +1,2 @@
-Emit angle-bracket include for dx/linalg.h in HLSL output (#14899)
-ad27721d94388316d8d4718f3f1d76f4db76cbfe
+Fix HLSL CoopMat.GetLength() and enable four SM 6.10 DXIL tests (#14915)
+e214b1e7b195873d86b5de93467cec51c1d89337
