@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796692054842,
+  "lastUpdate": 1796694720568,
   "repoUrl": "https://github.com/shader-slang/slang-material-modules-benchmark",
   "entries": {
     "Benchmark": [
@@ -150762,6 +150762,63 @@ window.BENCHMARK_DATA = {
           {
             "name": "precompilation : dxil",
             "value": 669.733125,
+            "unit": "milliseconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "SLANGWIN5$@nvidia.com",
+            "name": "unknown"
+          },
+          "committer": {
+            "email": "SLANGWIN5$@nvidia.com",
+            "name": "unknown"
+          },
+          "distinct": true,
+          "id": "e31a9fa62f22cc336e75f7e7a9b387a43cf40c7a",
+          "message": "Move the agentic class tests out of shader kernels (#14909)\n\nhttps://github.com/shader-slang/slang/commit/c543f3b1737c6f70483334e4e319bb1ad14f3527",
+          "timestamp": "2026-12-07T17:51:46-08:00",
+          "tree_id": "fe50edb76200f28c0bebd5e5243d4d6be0f845c1",
+          "url": "https://github.com/shader-slang/slang-material-modules-benchmark/commit/e31a9fa62f22cc336e75f7e7a9b387a43cf40c7a"
+        },
+        "date": 1796694714365,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "closesthit : mono : dxil",
+            "value": 1821.6875,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "anyhit : mono : dxil",
+            "value": 525.343125,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "shadow : mono : dxil",
+            "value": 523.9837500000001,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "closesthit : module : dxil",
+            "value": 1801.2612499999998,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "anyhit : module : dxil",
+            "value": 521.546875,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "shadow : module : dxil",
+            "value": 523.1274999999999,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "precompilation : dxil",
+            "value": 678.263125,
             "unit": "milliseconds"
           }
         ]
