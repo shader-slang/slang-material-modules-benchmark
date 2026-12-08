@@ -1,2 +1,2 @@
-Move the agentic class tests out of shader kernels (#14909)
-c543f3b1737c6f70483334e4e319bb1ad14f3527
+Emit angle-bracket include for dx/linalg.h in HLSL output (#14899)
+ad27721d94388316d8d4718f3f1d76f4db76cbfe
