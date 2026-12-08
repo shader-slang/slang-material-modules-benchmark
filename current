@@ -1,2 +1,2 @@
-Order slang-test tests by id=, then device key, and add id=/wait= options (#14913)
-c93626238f77da2ecf67d8809f8ac55a5126b6ee
+Publish slang-test history with CI analytics (#14892)
+f37611cff903144bfabdf6f96f439c1150a9bdfd
