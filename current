@@ -1,2 +1,2 @@
-Scope unbraced statement bodies as if they were braced (#14923)
-c99061e6da9a43b29ae5ff8362b47df91b2f14dd
+Remove unused setFuncTypeIntoRequirementDecl and its helper (#13976)
+52e33d24d8572ff11e234fb5a23e1492d06ecde1
