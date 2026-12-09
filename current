@@ -1,2 +1,2 @@
-Construct every class object through an allocating constructor (#14907)
-50817a57ed82f3481dbe2e3bdbde2029fcbceb96
+Split cpp into the cpu_kernel_cpp and cpu_host_cpp target atoms (#14873)
+6c833cb52d6e832ee77d4de8a2d886712ba0216c
