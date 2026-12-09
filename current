@@ -1,2 +1,2 @@
-Split cpp into the cpu_kernel_cpp and cpu_host_cpp target atoms (#14873)
-6c833cb52d6e832ee77d4de8a2d886712ba0216c
+Fold a nested constant aggregate into a global variable's initializer (#14949)
+fef6bd0b93040bc905220c88222933656141711d
