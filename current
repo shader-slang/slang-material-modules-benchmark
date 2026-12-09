@@ -1,2 +1,2 @@
-Encapsulate the token representation (#14826)
-ad759a8369d69a74b47918645c25fa87adcd9467
+Re-enable atomic-in-struct regression test (#14938)
+7937572af71f764b84346245e5be4a059a792a41
