@@ -1,2 +1,2 @@
-Validate CUDA SIMPLE tests with NVRTC in slang-test by default (#14945)
-c75a21cf3d994e954c644ff82bbf32af93570910
+Scope unbraced statement bodies as if they were braced (#14923)
+c99061e6da9a43b29ae5ff8362b47df91b2f14dd
