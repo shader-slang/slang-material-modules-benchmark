@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796827444788,
+  "lastUpdate": 1796846425220,
   "repoUrl": "https://github.com/shader-slang/slang-material-modules-benchmark",
   "entries": {
     "Benchmark": [
@@ -151845,6 +151845,63 @@ window.BENCHMARK_DATA = {
           {
             "name": "precompilation : dxil",
             "value": 719.6462500000001,
+            "unit": "milliseconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "SLANGWIN5$@nvidia.com",
+            "name": "unknown"
+          },
+          "committer": {
+            "email": "SLANGWIN5$@nvidia.com",
+            "name": "unknown"
+          },
+          "distinct": true,
+          "id": "2bd682140d1bde299db45e10553d9349eb4ee251",
+          "message": "Remove unused setFuncTypeIntoRequirementDecl and its helper (#13976)\n\nhttps://github.com/shader-slang/slang/commit/52e33d24d8572ff11e234fb5a23e1492d06ecde1",
+          "timestamp": "2026-12-09T12:00:06-08:00",
+          "tree_id": "022a750517437f44d89d62868f243b8ee511a7d1",
+          "url": "https://github.com/shader-slang/slang-material-modules-benchmark/commit/2bd682140d1bde299db45e10553d9349eb4ee251"
+        },
+        "date": 1796846417300,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "closesthit : mono : dxil",
+            "value": 1921.850625,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "anyhit : mono : dxil",
+            "value": 572.2937499999999,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "shadow : mono : dxil",
+            "value": 571.976875,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "closesthit : module : dxil",
+            "value": 1925.8887499999998,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "anyhit : module : dxil",
+            "value": 572.910625,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "shadow : module : dxil",
+            "value": 575.345625,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "precompilation : dxil",
+            "value": 715.4975000000001,
             "unit": "milliseconds"
           }
         ]
