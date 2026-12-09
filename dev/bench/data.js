@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796802848597,
+  "lastUpdate": 1796806635582,
   "repoUrl": "https://github.com/shader-slang/slang-material-modules-benchmark",
   "entries": {
     "Benchmark": [
@@ -151674,6 +151674,63 @@ window.BENCHMARK_DATA = {
           {
             "name": "precompilation : dxil",
             "value": 716.76,
+            "unit": "milliseconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "SLANGWIN4$@nvidia.com",
+            "name": "unknown"
+          },
+          "committer": {
+            "email": "SLANGWIN4$@nvidia.com",
+            "name": "unknown"
+          },
+          "distinct": true,
+          "id": "73679485ffda89474168d0f354424eb6bd93e8ac",
+          "message": "Fix capability inference for the default case of target and stage switches (#14950)\n\nhttps://github.com/shader-slang/slang/commit/9e474b4d9ac430600591c35bec4b683c57e9f288",
+          "timestamp": "2026-12-09T00:56:52-08:00",
+          "tree_id": "9f8bd671f87a31b8fd8fe11ccc1d66cbf101833f",
+          "url": "https://github.com/shader-slang/slang-material-modules-benchmark/commit/73679485ffda89474168d0f354424eb6bd93e8ac"
+        },
+        "date": 1796806620830,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "closesthit : mono : dxil",
+            "value": 1797.024375,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "anyhit : mono : dxil",
+            "value": 528.1806249999998,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "shadow : mono : dxil",
+            "value": 528.535625,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "closesthit : module : dxil",
+            "value": 1787.0300000000004,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "anyhit : module : dxil",
+            "value": 527.73,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "shadow : module : dxil",
+            "value": 527.08625,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "precompilation : dxil",
+            "value": 684.19875,
             "unit": "milliseconds"
           }
         ]
