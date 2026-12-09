@@ -1,2 +1,2 @@
-Fix capability inference for the default case of target and stage switches (#14950)
-9e474b4d9ac430600591c35bec4b683c57e9f288
+Validate CUDA SIMPLE tests with NVRTC in slang-test by default (#14945)
+c75a21cf3d994e954c644ff82bbf32af93570910
