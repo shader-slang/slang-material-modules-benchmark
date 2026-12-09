@@ -1,2 +1,2 @@
-Re-enable atomic-in-struct regression test (#14938)
-7937572af71f764b84346245e5be4a059a792a41
+Construct every class object through an allocating constructor (#14907)
+50817a57ed82f3481dbe2e3bdbde2029fcbceb96
