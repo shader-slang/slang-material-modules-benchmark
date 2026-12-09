@@ -1,2 +1,2 @@
-Stop function-extension synthesis after target resolution fails (#13677)
-da542fb42b1de6584f519943814f75e342dc1f53
+Skip NVRTC validation for the two neural-autodiff-constexpr-crash tests (#14973)
+5725c1be60aa62a541e483f79be2d645fc950793
