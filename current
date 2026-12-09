@@ -1,2 +1,2 @@
-Remove unused setFuncTypeIntoRequirementDecl and its helper (#13976)
-52e33d24d8572ff11e234fb5a23e1492d06ecde1
+Stop function-extension synthesis after target resolution fails (#13677)
+da542fb42b1de6584f519943814f75e342dc1f53
