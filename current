@@ -1,2 +1,2 @@
-Fold a nested constant aggregate into a global variable's initializer (#14949)
-fef6bd0b93040bc905220c88222933656141711d
+Fix capability inference for the default case of target and stage switches (#14950)
+9e474b4d9ac430600591c35bec4b683c57e9f288
