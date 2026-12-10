@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796861505004,
+  "lastUpdate": 1796863992888,
   "repoUrl": "https://github.com/shader-slang/slang-material-modules-benchmark",
   "entries": {
     "Benchmark": [
@@ -152073,6 +152073,63 @@ window.BENCHMARK_DATA = {
           {
             "name": "precompilation : dxil",
             "value": 700.0918750000001,
+            "unit": "milliseconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "SLANGWIN10X64-1$@nvidia.com",
+            "name": "unknown"
+          },
+          "committer": {
+            "email": "SLANGWIN10X64-1$@nvidia.com",
+            "name": "unknown"
+          },
+          "distinct": true,
+          "id": "ebb30eb71acfa02bb0ead1a52610585751fdcd8c",
+          "message": "Skip the infinity and NaN checks of scalar-half on Vulkan (#14956)\n\nhttps://github.com/shader-slang/slang/commit/d022615b6042494f0c6cf5d4f08e16cc4709bf0e",
+          "timestamp": "2026-12-09T16:52:56-08:00",
+          "tree_id": "f712ab42b52d96ed6bf98ad7597f6b3410a130c2",
+          "url": "https://github.com/shader-slang/slang-material-modules-benchmark/commit/ebb30eb71acfa02bb0ead1a52610585751fdcd8c"
+        },
+        "date": 1796863985853,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "closesthit : mono : dxil",
+            "value": 3076.075,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "anyhit : mono : dxil",
+            "value": 870.898125,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "shadow : mono : dxil",
+            "value": 878.1406250000001,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "closesthit : module : dxil",
+            "value": 3065.7237500000006,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "anyhit : module : dxil",
+            "value": 874.5987499999999,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "shadow : module : dxil",
+            "value": 874.22,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "precompilation : dxil",
+            "value": 1141.135,
             "unit": "milliseconds"
           }
         ]
