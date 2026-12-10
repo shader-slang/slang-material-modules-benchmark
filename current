@@ -1,2 +1,2 @@
-Report target-defined integer results consistently in IR constant folding (#14860)
-fffbfae309ea78a176888b3a1774ee108f930656
+Write null references explicitly in the ownership pass (#14947)
+046ee7bc075b8eb4fd3f19b79af20417a9b56293
