@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796898829392,
+  "lastUpdate": 1796907301041,
   "repoUrl": "https://github.com/shader-slang/slang-material-modules-benchmark",
   "entries": {
     "Benchmark": [
@@ -152472,6 +152472,63 @@ window.BENCHMARK_DATA = {
           {
             "name": "precompilation : dxil",
             "value": 693.2375000000001,
+            "unit": "milliseconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "SLANGWIN4$@nvidia.com",
+            "name": "unknown"
+          },
+          "committer": {
+            "email": "SLANGWIN4$@nvidia.com",
+            "name": "unknown"
+          },
+          "distinct": true,
+          "id": "a518759e78886a57258592f8e5e2e57da96eb923",
+          "message": "Report target-defined integer results consistently in IR constant folding (#14860)\n\nhttps://github.com/shader-slang/slang/commit/fffbfae309ea78a176888b3a1774ee108f930656",
+          "timestamp": "2026-12-10T04:54:45-08:00",
+          "tree_id": "c6d6ef7570154ddc15c3ff4682fc5b2c1bcbe5d6",
+          "url": "https://github.com/shader-slang/slang-material-modules-benchmark/commit/a518759e78886a57258592f8e5e2e57da96eb923"
+        },
+        "date": 1796907294824,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "closesthit : mono : dxil",
+            "value": 1807.1893750000002,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "anyhit : mono : dxil",
+            "value": 530.821875,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "shadow : mono : dxil",
+            "value": 528.7043749999999,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "closesthit : module : dxil",
+            "value": 1781.2718750000001,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "anyhit : module : dxil",
+            "value": 526.653125,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "shadow : module : dxil",
+            "value": 528.22875,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "precompilation : dxil",
+            "value": 680.348125,
             "unit": "milliseconds"
           }
         ]
