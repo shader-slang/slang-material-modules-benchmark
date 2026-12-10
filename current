@@ -1,2 +1,2 @@
-Skip NVRTC validation for the two neural-autodiff-constexpr-crash tests (#14973)
-5725c1be60aa62a541e483f79be2d645fc950793
+Read environment variables from the process environment block on Windows (#14954)
+301a8d5c0fb0f9e879e9667d62ccb452033fc70c
