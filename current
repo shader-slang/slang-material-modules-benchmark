@@ -1,2 +1,2 @@
-Replace DIAGNOSTIC_TEST with TEST in slang-test (#14976)
-75d97c95dad6cf738e578be85c3a8c2e19e80813
+Report target-defined integer results consistently in IR constant folding (#14860)
+fffbfae309ea78a176888b3a1774ee108f930656
