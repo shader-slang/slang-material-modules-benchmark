@@ -1,2 +1,2 @@
-Write null references explicitly in the ownership pass (#14947)
-046ee7bc075b8eb4fd3f19b79af20417a9b56293
+Reject read-write multisample textures on Metal (#14990)
+2c614dec65d6c61cd7903a08ffc79f700e080852
