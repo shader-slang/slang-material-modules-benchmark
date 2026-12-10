@@ -1,2 +1,2 @@
-Enable the negative tests of unsupported Metal depth textures (#14979)
-f61ac393a00a91fba88f7e78e05b84f51d59bdda
+Remove the ptx test lines that duplicate the cuda lines (#14967)
+2d41ea2b62c517e1f0a0fcbca3cff1ff00ee1a13
