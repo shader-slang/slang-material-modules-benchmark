@@ -1,2 +1,2 @@
-Fix two out-of-bounds shared memory accesses of the neural linear layout on CUDA (#14952)
-d5bde504fb90cb1661499cd0a671f614dde31c2e
+Cast Metal multisample Load coordinates to unsigned (#14971)
+e6faf9422481509a7ebd575c430cbadea8e2904c
