@@ -1,2 +1,2 @@
-tests: shrink neural-autodiff-constexpr-crash tests to hidden width 64 (#14981)
-6c3d119d6a527395594e0c221978a3f8bc120b98
+Replace DIAGNOSTIC_TEST with TEST in slang-test (#14976)
+75d97c95dad6cf738e578be85c3a8c2e19e80813
