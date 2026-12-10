@@ -1,2 +1,2 @@
-Skip the infinity and NaN checks of scalar-half on Vulkan (#14956)
-d022615b6042494f0c6cf5d4f08e16cc4709bf0e
+Fix two out-of-bounds shared memory accesses of the neural linear layout on CUDA (#14952)
+d5bde504fb90cb1661499cd0a671f614dde31c2e
