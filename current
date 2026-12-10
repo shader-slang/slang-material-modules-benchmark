@@ -1,2 +1,2 @@
-Read environment variables from the process environment block on Windows (#14954)
-301a8d5c0fb0f9e879e9667d62ccb452033fc70c
+Skip the infinity and NaN checks of scalar-half on Vulkan (#14956)
+d022615b6042494f0c6cf5d4f08e16cc4709bf0e
