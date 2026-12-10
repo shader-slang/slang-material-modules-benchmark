@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796863992888,
+  "lastUpdate": 1796867036008,
   "repoUrl": "https://github.com/shader-slang/slang-material-modules-benchmark",
   "entries": {
     "Benchmark": [
@@ -152130,6 +152130,63 @@ window.BENCHMARK_DATA = {
           {
             "name": "precompilation : dxil",
             "value": 1141.135,
+            "unit": "milliseconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "SLANGWIN4$@nvidia.com",
+            "name": "unknown"
+          },
+          "committer": {
+            "email": "SLANGWIN4$@nvidia.com",
+            "name": "unknown"
+          },
+          "distinct": true,
+          "id": "7281b144ed0a69fe8257d161fb7619e7726b6853",
+          "message": "Fix two out-of-bounds shared memory accesses of the neural linear layout on CUDA (#14952)\n\nhttps://github.com/shader-slang/slang/commit/d5bde504fb90cb1661499cd0a671f614dde31c2e",
+          "timestamp": "2026-12-09T17:43:40-08:00",
+          "tree_id": "c6b5dc77e00512097ddb1ffa597e905f74ffe98b",
+          "url": "https://github.com/shader-slang/slang-material-modules-benchmark/commit/7281b144ed0a69fe8257d161fb7619e7726b6853"
+        },
+        "date": 1796867028356,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "closesthit : mono : dxil",
+            "value": 1821.9875,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "anyhit : mono : dxil",
+            "value": 539.1168749999999,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "shadow : mono : dxil",
+            "value": 539.6293750000001,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "closesthit : module : dxil",
+            "value": 1821.375,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "anyhit : module : dxil",
+            "value": 538.884375,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "shadow : module : dxil",
+            "value": 537.89375,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "precompilation : dxil",
+            "value": 692.958125,
             "unit": "milliseconds"
           }
         ]
