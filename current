@@ -1,2 +1,2 @@
-Cast Metal multisample Load coordinates to unsigned (#14971)
-e6faf9422481509a7ebd575c430cbadea8e2904c
+Enable the negative tests of unsupported Metal depth textures (#14979)
+f61ac393a00a91fba88f7e78e05b84f51d59bdda
