@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796881287914,
+  "lastUpdate": 1796882452201,
   "repoUrl": "https://github.com/shader-slang/slang-material-modules-benchmark",
   "entries": {
     "Benchmark": [
@@ -152301,6 +152301,63 @@ window.BENCHMARK_DATA = {
           {
             "name": "precompilation : dxil",
             "value": 1187.25375,
+            "unit": "milliseconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "SLANGWIN4$@nvidia.com",
+            "name": "unknown"
+          },
+          "committer": {
+            "email": "SLANGWIN4$@nvidia.com",
+            "name": "unknown"
+          },
+          "distinct": true,
+          "id": "9210c639d849e4744f5e1250c6bd22ba6f42e961",
+          "message": "Remove the ptx test lines that duplicate the cuda lines (#14967)\n\nhttps://github.com/shader-slang/slang/commit/2d41ea2b62c517e1f0a0fcbca3cff1ff00ee1a13",
+          "timestamp": "2026-12-09T22:00:29-08:00",
+          "tree_id": "8e5dde0f5c4a35d3f04a66be9eecd095d715233f",
+          "url": "https://github.com/shader-slang/slang-material-modules-benchmark/commit/9210c639d849e4744f5e1250c6bd22ba6f42e961"
+        },
+        "date": 1796882437556,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "closesthit : mono : dxil",
+            "value": 1927.7225000000003,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "anyhit : mono : dxil",
+            "value": 571.304375,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "shadow : mono : dxil",
+            "value": 574.563125,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "closesthit : module : dxil",
+            "value": 1923.3975,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "anyhit : module : dxil",
+            "value": 571.879375,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "shadow : module : dxil",
+            "value": 573.338125,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "precompilation : dxil",
+            "value": 719.5749999999999,
             "unit": "milliseconds"
           }
         ]
