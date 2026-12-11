@@ -1,2 +1,2 @@
-Lower the result of a function that throws to a struct with typed fields (#14978)
-8e67e9b1cf5d18eed609625d3d01b1051a460928
+Build arrays in slang.functional with generateComposite and mapComposite instructions (#14989)
+986e2f3d82fa9c862b5aebc31eb78448dd02e0f5
