@@ -1,2 +1,2 @@
-Record a folded inst's users before folding it in IR specialization (#14993)
-419b8b0899008d223a6e27e2ea3f7cc0968661de
+Require GL_ARB_texture_cube_map_array for cube arrays below GLSL 4.00 (#15034)
+4c3000c47108bcea6aa0a1bbb2e55118c70d845a
