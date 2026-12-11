@@ -1,2 +1,2 @@
-Stop recommending -server-count for slang-test (#15039)
-be9b529b33e03f8d20f7674b22a44cb28d8b1dcc
+Record a folded inst's users before folding it in IR specialization (#14993)
+419b8b0899008d223a6e27e2ea3f7cc0968661de
