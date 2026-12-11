@@ -1,2 +1,2 @@
-Reject read-write multisample textures on Metal (#14990)
-2c614dec65d6c61cd7903a08ffc79f700e080852
+Add a nightly workflow that runs the CI tests with slangc options (#15001)
+f0245d1a5ee72d146f17c552f6b4f86b908aa07d
