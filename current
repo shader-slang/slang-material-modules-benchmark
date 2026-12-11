@@ -1,2 +1,2 @@
-Validate GLSL tests with glslang in slang-test by default (#15035)
-0c27bc309f54e5b59bd5e2a5a3a4b9bc27540b0a
+Enable the WGSL compute tests of 1D, multisample and write-only textures (#15052)
+ea72807df1420608bc5e5b187e2050b1da69d0ca
