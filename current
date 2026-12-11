@@ -1,2 +1,2 @@
-Fix the portable implementation of `msad4` (#14986)
-ebe6eec942f1646b492eec63605507938a80495a
+Validate GLSL tests with glslang in slang-test by default (#15035)
+0c27bc309f54e5b59bd5e2a5a3a4b9bc27540b0a
