@@ -1,2 +1,2 @@
-Require GL_ARB_texture_cube_map_array for cube arrays below GLSL 4.00 (#15034)
-4c3000c47108bcea6aa0a1bbb2e55118c70d845a
+Lower the result of a function that throws to a struct with typed fields (#14978)
+8e67e9b1cf5d18eed609625d3d01b1051a460928
