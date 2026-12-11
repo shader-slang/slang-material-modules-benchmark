@@ -1,2 +1,2 @@
-Validate WGSL SIMPLE tests with Tint in slang-test by default (#15055)
-6f9e1beb7bfe1fb2a9b8acb2107a5221ce9abee4
+Preserve opened interface types in function reflection (#14996)
+c0b96e2af9faab62973ce9fd9a603729049f28b9
