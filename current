@@ -1,2 +1,2 @@
-Preserve opened interface types in function reflection (#14996)
-c0b96e2af9faab62973ce9fd9a603729049f28b9
+Update slang-rhi; reflect GLSL buffer blocks as structured buffers on non-Khronos targets (#14922)
+3ece8c489658afe9099028f3d8ad13ab72ebb6bd
