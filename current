@@ -1,2 +1,2 @@
-Run the Slang options CI weekly instead of nightly (#15062)
-354293221fb7930758b01764d9161469079f2e6e
+Fold large uint64_t to floating-point conversions as unsigned in IR SCCP (#15061)
+f70aad14a0abf525bab8194d89b4e40249d7aab2
