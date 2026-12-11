@@ -1,2 +1,2 @@
-Report uninitialized class references in generic code after specialization (#14944)
-31de23d351674ab0a6f2e045baa9f89901401615
+Fix language server lookups in the body of `if (let ...)` (#15020)
+2c668112515e6d7e20b202f74059a1d599085526
