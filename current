@@ -1,2 +1,2 @@
-Fold large uint64_t to floating-point conversions as unsigned in IR SCCP (#15061)
-f70aad14a0abf525bab8194d89b4e40249d7aab2
+Validate WGSL SIMPLE tests with Tint in slang-test by default (#15055)
+6f9e1beb7bfe1fb2a9b8acb2107a5221ce9abee4
