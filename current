@@ -1,2 +1,2 @@
-Enable the WGSL compute tests of 1D, multisample and write-only textures (#15052)
-ea72807df1420608bc5e5b187e2050b1da69d0ca
+Enable the GLSL test of DepthTexture2DArray (#15058)
+91b401270ea13eb0b97b6abc9f683150caef580a
