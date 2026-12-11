@@ -1,2 +1,2 @@
-Add a nightly workflow that runs the CI tests with slangc options (#15001)
-f0245d1a5ee72d146f17c552f6b4f86b908aa07d
+Report uninitialized class references in generic code after specialization (#14944)
+31de23d351674ab0a6f2e045baa9f89901401615
