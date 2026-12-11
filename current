@@ -1,2 +1,2 @@
-Pool lexemes and tokens with trivia (#14846)
-292c93864a3794d0964bb917549de37ac6481f41
+Report fatal diagnostics before terminating without exceptions (#14704)
+2fe4b3bdc4e888ecc887509c17635d49330f3cac
