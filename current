@@ -1,2 +1,2 @@
-Split constant-index local resource array accesses before SSA promotion (#15069)
-958398cc361d70bdf92eac07a823a0618065c1de
+Mention Metal in the help text of -enable-debug-layers (#15054)
+a9bedbea0cbb446d9b366b5b2515b0f34530e9b0
