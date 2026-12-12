@@ -1,2 +1,2 @@
-Add a TODO for the two Windows-only expected failures (#15098)
-eececb9f4ae3c9c6c78c2bcead15bca297b7d4d2
+Evaluate an expression temporary once when the type of a variable refers to it (#14977)
+6ce83948f911c2ed612540fe047aebe23efa24b0
