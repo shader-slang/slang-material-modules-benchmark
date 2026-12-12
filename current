@@ -1,2 +1,2 @@
-Fix invalid SPIR-V from the GLSL route for firstbithigh and spec constants (#15094)
-7109e585face00b0548b1e7d6ebaa4cbfa53f3fc
+Add a TODO for the two Windows-only expected failures (#15098)
+eececb9f4ae3c9c6c78c2bcead15bca297b7d4d2
