@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797092808560,
+  "lastUpdate": 1797094272079,
   "repoUrl": "https://github.com/shader-slang/slang-material-modules-benchmark",
   "entries": {
     "Benchmark": [
@@ -154182,6 +154182,63 @@ window.BENCHMARK_DATA = {
           {
             "name": "precompilation : dxil",
             "value": 698.749375,
+            "unit": "milliseconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "SLANGWIN10X64-1$@nvidia.com",
+            "name": "unknown"
+          },
+          "committer": {
+            "email": "SLANGWIN10X64-1$@nvidia.com",
+            "name": "unknown"
+          },
+          "distinct": true,
+          "id": "6ceb201a02c5efd3baafb0eeeec655fd0f7a10de",
+          "message": "Enable the GLSL compute tests of RWTexture2DMS (#15093)\n\nhttps://github.com/shader-slang/slang/commit/8c6d11d54aeebbd7b8430d0a79b0d043d7790156",
+          "timestamp": "2026-12-12T08:50:51-08:00",
+          "tree_id": "ecba6363e391d67abe1fedae327d6f59d8083575",
+          "url": "https://github.com/shader-slang/slang-material-modules-benchmark/commit/6ceb201a02c5efd3baafb0eeeec655fd0f7a10de"
+        },
+        "date": 1797094261413,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "closesthit : mono : dxil",
+            "value": 3137.356875,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "anyhit : mono : dxil",
+            "value": 893.621875,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "shadow : mono : dxil",
+            "value": 883.02875,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "closesthit : module : dxil",
+            "value": 3080.4093750000006,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "anyhit : module : dxil",
+            "value": 883.743125,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "shadow : module : dxil",
+            "value": 890.188125,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "precompilation : dxil",
+            "value": 1159.0349999999999,
             "unit": "milliseconds"
           }
         ]
