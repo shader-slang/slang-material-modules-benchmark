@@ -1,2 +1,2 @@
-Give class references an explicit `ClassRef` type in the IR (#15038)
-d10c23d451473af173d421b2ba98681d5db43ba0
+Use sccache for the macOS x86_64 and macOS 27 builds (#15085)
+dc29aa63893843f70dc361be7e0a32861016ec07
