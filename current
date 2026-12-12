@@ -1,2 +1,2 @@
-Mention Metal in the help text of -enable-debug-layers (#15054)
-a9bedbea0cbb446d9b366b5b2515b0f34530e9b0
+Emit zero-filled SPIR-V arrays as OpConstantNull (#15030)
+3245a58e9be5767515636f3405b1626a0ac32846
