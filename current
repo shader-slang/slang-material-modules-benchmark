@@ -1,2 +1,2 @@
-Use sccache for the macOS x86_64 and macOS 27 builds (#15085)
-dc29aa63893843f70dc361be7e0a32861016ec07
+Emit CoopVec sin and cos element by element for SPIR-V (#15082)
+d06b22278cb45aadf657f4c3e954cff02d481870
