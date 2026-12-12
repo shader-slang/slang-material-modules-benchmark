@@ -1,2 +1,2 @@
-Report fatal diagnostics before terminating without exceptions (#14704)
-2fe4b3bdc4e888ecc887509c17635d49330f3cac
+Split constant-index local resource array accesses before SSA promotion (#15069)
+958398cc361d70bdf92eac07a823a0618065c1de
