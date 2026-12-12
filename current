@@ -1,2 +1,2 @@
-Forward the compiler launchers to the DXC source build (#15092)
-bfbaaac9d33b054b9460f8ef4f9c1457d2e69d63
+Fix invalid SPIR-V from the GLSL route for firstbithigh and spec constants (#15094)
+7109e585face00b0548b1e7d6ebaa4cbfa53f3fc
