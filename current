@@ -1,2 +1,2 @@
-Emit CoopVec sin and cos element by element for SPIR-V (#15082)
-d06b22278cb45aadf657f4c3e954cff02d481870
+Enable the GLSL compute tests of multisample textures (#15084)
+3c16e929493b0ed9579e02a3abcb06a7e9f984a4
