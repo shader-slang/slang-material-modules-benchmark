@@ -1,2 +1,2 @@
-Emit zero-filled SPIR-V arrays as OpConstantNull (#15030)
-3245a58e9be5767515636f3405b1626a0ac32846
+Give class references an explicit `ClassRef` type in the IR (#15038)
+d10c23d451473af173d421b2ba98681d5db43ba0
