@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797071318080,
+  "lastUpdate": 1797077957102,
   "repoUrl": "https://github.com/shader-slang/slang-material-modules-benchmark",
   "entries": {
     "Benchmark": [
@@ -154011,6 +154011,63 @@ window.BENCHMARK_DATA = {
           {
             "name": "precompilation : dxil",
             "value": 692.7856249999999,
+            "unit": "milliseconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "SLANGWIN5$@nvidia.com",
+            "name": "unknown"
+          },
+          "committer": {
+            "email": "SLANGWIN5$@nvidia.com",
+            "name": "unknown"
+          },
+          "distinct": true,
+          "id": "6239b27a0ad4d67de39212d18023542f266a3c9d",
+          "message": "Emit CoopVec sin and cos element by element for SPIR-V (#15082)\n\nhttps://github.com/shader-slang/slang/commit/d06b22278cb45aadf657f4c3e954cff02d481870",
+          "timestamp": "2026-12-12T04:19:01-08:00",
+          "tree_id": "08e02761e91deb28e9e1e6e5e9fdcde71a7f3450",
+          "url": "https://github.com/shader-slang/slang-material-modules-benchmark/commit/6239b27a0ad4d67de39212d18023542f266a3c9d"
+        },
+        "date": 1797077949641,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "closesthit : mono : dxil",
+            "value": 1844.8375000000003,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "anyhit : mono : dxil",
+            "value": 544.920625,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "shadow : mono : dxil",
+            "value": 543.6637499999999,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "closesthit : module : dxil",
+            "value": 1828.459375,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "anyhit : module : dxil",
+            "value": 542.970625,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "shadow : module : dxil",
+            "value": 549.61625,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "precompilation : dxil",
+            "value": 696.6212499999999,
             "unit": "milliseconds"
           }
         ]
