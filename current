@@ -1,2 +1,2 @@
-Run the sccache prune jobs when a job above the build was skipped (#15119)
-ad1dbf79b2c5150d3a71d4b347df304b47334254
+Run the sccache population every 4 hours (#15121)
+fd126a7d7b648f5c3a28cd47ffd0535e29f4194a
