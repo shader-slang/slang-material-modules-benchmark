@@ -1,2 +1,2 @@
-Require GL_ARB_fragment_shader_interlock for GLSL RasterizerOrderedTexture (#15096)
-9797a01f4f97e6f1fbf0bc3d137edf7d5e78df8a
+Release temporaries at the end of the full expression (#14975)
+d0cd12173af43020013d87d357973c95b7145a67
