@@ -1,2 +1,2 @@
-Run the sccache population every 4 hours (#15121)
-fd126a7d7b648f5c3a28cd47ffd0535e29f4194a
+Link the disabled WGSL compute tests to the slang-rhi issues (#15120)
+3e33c4ebf238c731bf5e354b15b6dcd6d4a3c642
