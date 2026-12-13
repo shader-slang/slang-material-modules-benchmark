@@ -1,2 +1,2 @@
-Enable the GLSL compute tests of RasterizerOrderedTexture (#15101)
-2301a1822a88ec17a617fc1eefb7db68e8dae73b
+Legalize the instructions that depend on an interface type (#15102)
+45c368e7324a2696d1d79bc8c070a2e385b39df8
