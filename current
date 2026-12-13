@@ -1,2 +1,2 @@
-Release temporaries at the end of the full expression (#14975)
-d0cd12173af43020013d87d357973c95b7145a67
+Count references to COM interfaces explicitly in the IR (#15047)
+e512cf88b938610bc3e0309122ec6a848288c78a
