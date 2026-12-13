@@ -1,2 +1,2 @@
-Delete the old sccache keys right after each populate build (#15116)
-0735b443d98627d99f6978279650987b92a512b3
+Run the sccache prune jobs when a job above the build was skipped (#15119)
+ad1dbf79b2c5150d3a71d4b347df304b47334254
