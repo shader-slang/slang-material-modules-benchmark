@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797131939328,
+  "lastUpdate": 1797137858035,
   "repoUrl": "https://github.com/shader-slang/slang-material-modules-benchmark",
   "entries": {
     "Benchmark": [
@@ -154638,6 +154638,63 @@ window.BENCHMARK_DATA = {
           {
             "name": "precompilation : dxil",
             "value": 1194.9381250000001,
+            "unit": "milliseconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "SLANGWIN5$@nvidia.com",
+            "name": "unknown"
+          },
+          "committer": {
+            "email": "SLANGWIN5$@nvidia.com",
+            "name": "unknown"
+          },
+          "distinct": true,
+          "id": "9966ed3c95ef05aab72ff251c0e3210cfe802fff",
+          "message": "Enable the GLSL compute tests of RasterizerOrderedTexture (#15101)\n\nhttps://github.com/shader-slang/slang/commit/2301a1822a88ec17a617fc1eefb7db68e8dae73b",
+          "timestamp": "2026-12-12T20:57:20-08:00",
+          "tree_id": "337ea60c7341df6b9c4a5ec3c9c5e0e5cc9022d9",
+          "url": "https://github.com/shader-slang/slang-material-modules-benchmark/commit/9966ed3c95ef05aab72ff251c0e3210cfe802fff"
+        },
+        "date": 1797137847997,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "closesthit : mono : dxil",
+            "value": 1962.9668749999998,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "anyhit : mono : dxil",
+            "value": 566.0656250000001,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "shadow : mono : dxil",
+            "value": 566.779375,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "closesthit : module : dxil",
+            "value": 1942.4,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "anyhit : module : dxil",
+            "value": 565.8724999999998,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "shadow : module : dxil",
+            "value": 570.4593749999999,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "precompilation : dxil",
+            "value": 723.741875,
             "unit": "milliseconds"
           }
         ]
