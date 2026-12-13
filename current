@@ -1,2 +1,2 @@
-Link the disabled WGSL compute tests to the slang-rhi issues (#15120)
-3e33c4ebf238c731bf5e354b15b6dcd6d4a3c642
+Add a fragment-stage runtime test to every generated texture types test (#15123)
+b42b8b63cdf60257f2512e6c4897b81761482a8c
