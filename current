@@ -1,2 +1,2 @@
-Share a selector for resources chosen by the same branch (#15070)
-ca892bb4ab3123fac8c2ecd363bcf8c4bcf26fdb
+Do not build DXC from source in the CI builds (#15127)
+810bb795003a3885ae0a0022b82081eabb7b9dd0
