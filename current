@@ -1,2 +1,2 @@
-Add option to omit /d1trimfile in CI builds that use sccache (#15088)
-3d8ecca3cbef65ae466a8734ec381c26ff2ad035
+Skip tests, replayer, RHI and DXC source build in release.yml (#15151)
+c952aaa8327db8c55b9718e82f5434a6d52d9248
