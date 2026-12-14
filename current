@@ -1,2 +1,2 @@
-Use sccache for the generators of the wasm build (#15135)
-5fd55e43bf7015f09b1c1fcc5950ceecde5573da
+Revert the review policy for pull requests that need no human review (#15137)
+74ff6b6caf4f44b09893fe1bf78611a21e955ea2
