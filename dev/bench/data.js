@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797263860435,
+  "lastUpdate": 1797268496359,
   "repoUrl": "https://github.com/shader-slang/slang-material-modules-benchmark",
   "entries": {
     "Benchmark": [
@@ -155607,6 +155607,63 @@ window.BENCHMARK_DATA = {
           {
             "name": "precompilation : dxil",
             "value": 696.6225000000001,
+            "unit": "milliseconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "SLANGWIN10X64-1$@nvidia.com",
+            "name": "unknown"
+          },
+          "committer": {
+            "email": "SLANGWIN10X64-1$@nvidia.com",
+            "name": "unknown"
+          },
+          "distinct": true,
+          "id": "debab53c17196288c3e59a792b47a09aa7d93c99",
+          "message": "Add option to omit /d1trimfile in CI builds that use sccache (#15088)\n\nhttps://github.com/shader-slang/slang/commit/3d8ecca3cbef65ae466a8734ec381c26ff2ad035",
+          "timestamp": "2026-12-14T09:14:39-08:00",
+          "tree_id": "24e9ae34c3a8a49377b9dedb83ce4ec10648b0cd",
+          "url": "https://github.com/shader-slang/slang-material-modules-benchmark/commit/debab53c17196288c3e59a792b47a09aa7d93c99"
+        },
+        "date": 1797268489644,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "closesthit : mono : dxil",
+            "value": 3288.461875000001,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "anyhit : mono : dxil",
+            "value": 921.01875,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "shadow : mono : dxil",
+            "value": 912.6343750000001,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "closesthit : module : dxil",
+            "value": 3083.4887500000004,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "anyhit : module : dxil",
+            "value": 899.9700000000001,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "shadow : module : dxil",
+            "value": 898.8487500000002,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "precompilation : dxil",
+            "value": 1181.869375,
             "unit": "milliseconds"
           }
         ]
