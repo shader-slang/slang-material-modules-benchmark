@@ -1,2 +1,2 @@
-Let only sccache-populate save sccache data (#15134)
-0072eacbfce88199dcfc7c9d710abe4210b6bf4b
+Use sccache for the generators of the wasm build (#15135)
+5fd55e43bf7015f09b1c1fcc5950ceecde5573da
