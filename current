@@ -1,2 +1,2 @@
-Do not build DXC from source in the CI builds (#15127)
-810bb795003a3885ae0a0022b82081eabb7b9dd0
+Add a review policy for pull requests that need no human review (#15129)
+d82372bb9548f625ceddd31408d177321e3853b4
