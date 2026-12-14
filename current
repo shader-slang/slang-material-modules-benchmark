@@ -1,2 +1,2 @@
-Add Windows aarch64 and sanitizer keys to sccache-populate (#15125)
-ba79525fbbb1addede8c01f9d1559e4b42c0a01c
+Let only sccache-populate save sccache data (#15134)
+0072eacbfce88199dcfc7c9d710abe4210b6bf4b
