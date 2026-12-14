@@ -1,2 +1,2 @@
-Add a fragment-stage runtime test to every generated texture types test (#15123)
-b42b8b63cdf60257f2512e6c4897b81761482a8c
+Cache the Slang sources and limit the sccache size of each key (#15124)
+8181fa280edb9cd7d0877dcea972c79448245ca7
