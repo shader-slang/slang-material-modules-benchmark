@@ -1,2 +1,2 @@
-Cache the Slang sources and limit the sccache size of each key (#15124)
-8181fa280edb9cd7d0877dcea972c79448245ca7
+Share a selector for resources chosen by the same branch (#15070)
+ca892bb4ab3123fac8c2ecd363bcf8c4bcf26fdb
