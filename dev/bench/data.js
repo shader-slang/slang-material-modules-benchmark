@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797307632689,
+  "lastUpdate": 1797313420274,
   "repoUrl": "https://github.com/shader-slang/slang-material-modules-benchmark",
   "entries": {
     "Benchmark": [
@@ -156063,6 +156063,63 @@ window.BENCHMARK_DATA = {
           {
             "name": "precompilation : dxil",
             "value": 701.039375,
+            "unit": "milliseconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "SLANGWIN10X64-1$@nvidia.com",
+            "name": "unknown"
+          },
+          "committer": {
+            "email": "SLANGWIN10X64-1$@nvidia.com",
+            "name": "unknown"
+          },
+          "distinct": true,
+          "id": "7a9d72d5938e90553298c0d595029674a2fc97cc",
+          "message": "Pass ConstantBuffer data by address to by-value callees (#15154)\n\nhttps://github.com/shader-slang/slang/commit/64bcadc3dd2f00a088f0661b509fcb27704d0ac0",
+          "timestamp": "2026-12-14T21:43:18-08:00",
+          "tree_id": "5f6dc3b4513376a6e6bb05ca81b8328e7b899574",
+          "url": "https://github.com/shader-slang/slang-material-modules-benchmark/commit/7a9d72d5938e90553298c0d595029674a2fc97cc"
+        },
+        "date": 1797313408548,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "closesthit : mono : dxil",
+            "value": 3091.4725000000003,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "anyhit : mono : dxil",
+            "value": 894.985,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "shadow : mono : dxil",
+            "value": 894.5199999999998,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "closesthit : module : dxil",
+            "value": 3099.6506250000007,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "anyhit : module : dxil",
+            "value": 893.0875000000001,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "shadow : module : dxil",
+            "value": 897.4793749999999,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "precompilation : dxil",
+            "value": 1162.1675,
             "unit": "milliseconds"
           }
         ]
