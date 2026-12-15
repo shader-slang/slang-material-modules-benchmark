@@ -1,2 +1,2 @@
-Specialize the interface types in the result of a throwing function (#15113)
-ee5122670051b3a0c69d23989de90f4cda761cd7
+Run the static-library unit tests nightly on all ci.yml platforms (#15162)
+12cd7048ac1be2359cafe23244252a42dca438ca
