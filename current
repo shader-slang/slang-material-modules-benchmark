@@ -1,2 +1,2 @@
-Skip tests, replayer, RHI and DXC source build in release.yml (#15151)
-c952aaa8327db8c55b9718e82f5434a6d52d9248
+Regenerate design docs for the lexeme and token rewrite (#15153)
+879fc21c50c67f3d601e8860bd4351b901bf6e8e
