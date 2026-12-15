@@ -1,2 +1,2 @@
-Fix sccache restore failure in the wasm CI build (#15205)
-90b4173c3cdde4c654a5c1e931d144af205b3514
+Install gfx.slang and slang.slang from the source directory (#15206)
+54118481c851ee2712c63d8a0f44adfbba4256c5
