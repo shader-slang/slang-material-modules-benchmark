@@ -1,2 +1,2 @@
-Archive only the sccache object shards in macOS CI (#15211)
-f905b5e8f84e26ab515c4ff8fb5e5c66ae2f104e
+Build universal macOS binaries in the nightly chain (#15215)
+a38ae13fbe34516e36ae97ffe3416c4e33279c2d
