@@ -1,2 +1,2 @@
-Diagnose declarations whose type depends on a value of an interface type (#15106)
-7787e8e5e349422ed1952b82ed12fc02e3943fd0
+Allow a class method to convert an object of its class to a COM interface (#15108)
+6c60eb6a2184a9bec6043084b6ee6adcad1cfe4a
