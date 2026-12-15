@@ -1,2 +1,2 @@
-Allow a class method to convert an object of its class to a COM interface (#15108)
-6c60eb6a2184a9bec6043084b6ee6adcad1cfe4a
+Derive the linkage name of a specialization from the identity of its arguments (#15111)
+eec260ba711e3c88b32ef709467d73f5325611c8
