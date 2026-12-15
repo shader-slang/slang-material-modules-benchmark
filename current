@@ -1,2 +1,2 @@
-Add automatic first and sticky approvals for pull requests opened by people (#15144)
-27c33cf89cdcff5e5118dfe4208140a17ec98f43
+Run the release build in the nightly chain (#15218)
+86a4505bd63ff8e8b291294a2cb447e56ba0f7c6
