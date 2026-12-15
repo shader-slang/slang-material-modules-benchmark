@@ -1,2 +1,2 @@
-Regenerate design docs for the lexeme and token rewrite (#15153)
-879fc21c50c67f3d601e8860bd4351b901bf6e8e
+Validate HLSL SIMPLE tests with the downstream compiler in slang-test (#15059)
+e2b81081f8558183894e867cb594722bf87b99f6
