@@ -1,2 +1,2 @@
-Run CPack in the weekly CMake options builds (#15212)
-9878bdd7d0fa02dd13a84725067decb0edfe67e6
+Run the weekly workflows in one chain from weekly.yml (#15213)
+7216b2640414f8322e1e8d327537e1df0ac8dbbc
