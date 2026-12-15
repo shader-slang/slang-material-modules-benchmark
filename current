@@ -1,2 +1,2 @@
-Validate HLSL SIMPLE tests with the downstream compiler in slang-test (#15059)
-e2b81081f8558183894e867cb594722bf87b99f6
+Specialize dynamic dispatch in the initializers of global variables (#15112)
+abdcd4ba1535197d5a50e51ebdf8a341d7746c22
