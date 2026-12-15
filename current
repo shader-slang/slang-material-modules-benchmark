@@ -1,2 +1,2 @@
-Run the static-library unit tests nightly on all ci.yml platforms (#15162)
-12cd7048ac1be2359cafe23244252a42dca438ca
+Diagnose declarations whose type depends on a value of an interface type (#15106)
+7787e8e5e349422ed1952b82ed12fc02e3943fd0
