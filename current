@@ -1,2 +1,2 @@
-Specialize dynamic dispatch in the initializers of global variables (#15112)
-abdcd4ba1535197d5a50e51ebdf8a341d7746c22
+Pack NativeString for dynamic dispatch and report types that have no packing (#15114)
+dc3f2ff1d0910dd1bfa68056e0731a90482d2332
