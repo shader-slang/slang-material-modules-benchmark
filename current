@@ -1,2 +1,2 @@
-Run the weekly workflows in one chain from weekly.yml (#15213)
-7216b2640414f8322e1e8d327537e1df0ac8dbbc
+Archive only the sccache object shards in macOS CI (#15211)
+f905b5e8f84e26ab515c4ff8fb5e5c66ae2f104e
