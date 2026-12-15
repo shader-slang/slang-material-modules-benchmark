@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797300010384,
+  "lastUpdate": 1797300782534,
   "repoUrl": "https://github.com/shader-slang/slang-material-modules-benchmark",
   "entries": {
     "Benchmark": [
@@ -155892,6 +155892,63 @@ window.BENCHMARK_DATA = {
           {
             "name": "precompilation : dxil",
             "value": 699.6362499999999,
+            "unit": "milliseconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "SLANGWIN4$@nvidia.com",
+            "name": "unknown"
+          },
+          "committer": {
+            "email": "SLANGWIN4$@nvidia.com",
+            "name": "unknown"
+          },
+          "distinct": true,
+          "id": "dd6fd8cf67963e61c4e8e74f096b60c045ffbecb",
+          "message": "Pack NativeString for dynamic dispatch and report types that have no packing (#15114)\n\nhttps://github.com/shader-slang/slang/commit/dc3f2ff1d0910dd1bfa68056e0731a90482d2332",
+          "timestamp": "2026-12-14T18:12:35-08:00",
+          "tree_id": "01a5bf43ff023ee50473627676f4fe1cf4c4e19c",
+          "url": "https://github.com/shader-slang/slang-material-modules-benchmark/commit/dd6fd8cf67963e61c4e8e74f096b60c045ffbecb"
+        },
+        "date": 1797300763200,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "closesthit : mono : dxil",
+            "value": 2010.3856250000001,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "anyhit : mono : dxil",
+            "value": 579.281875,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "shadow : mono : dxil",
+            "value": 578.826875,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "closesthit : module : dxil",
+            "value": 1992.41375,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "anyhit : module : dxil",
+            "value": 578.11125,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "shadow : module : dxil",
+            "value": 575.6575,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "precompilation : dxil",
+            "value": 737.175,
             "unit": "milliseconds"
           }
         ]
