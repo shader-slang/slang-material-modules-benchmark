@@ -1,2 +1,2 @@
-Build universal macOS binaries in the nightly chain (#15215)
-a38ae13fbe34516e36ae97ffe3416c4e33279c2d
+Add automatic first and sticky approvals for pull requests opened by people (#15144)
+27c33cf89cdcff5e5118dfe4208140a17ec98f43
