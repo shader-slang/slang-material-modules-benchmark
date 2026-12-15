@@ -1,2 +1,2 @@
-Pass ConstantBuffer data by address to by-value callees (#15154)
-64bcadc3dd2f00a088f0661b509fcb27704d0ac0
+Specialize the interface types in the result of a throwing function (#15113)
+ee5122670051b3a0c69d23989de90f4cda761cd7
