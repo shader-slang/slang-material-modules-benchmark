@@ -1,2 +1,2 @@
-Install gfx.slang and slang.slang from the source directory (#15206)
-54118481c851ee2712c63d8a0f44adfbba4256c5
+Run CPack in the weekly CMake options builds (#15212)
+9878bdd7d0fa02dd13a84725067decb0edfe67e6
