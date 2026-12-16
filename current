@@ -1,2 +1,2 @@
-Add [vk::invariant] to emit SPIR-V Invariant decoration (#15222)
-778c43403d98100d0faebc6063b6b789b666c293
+Skip shader parameter layout passes for Torch (#14997)
+6f7b313fae21d951dfcb8b451a44a9041aa49a95
