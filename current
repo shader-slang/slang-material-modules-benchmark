@@ -1,2 +1,2 @@
-Keep `some(none)` distinct from `none` in nested optionals (#15199)
-81fe0d142294c618d9f8a04c69fe9f207a178342
+Explain the defer pass in terms of stacks of pending defers (#15217)
+57568405040a20cff1b433f092d7aa094acd7776
