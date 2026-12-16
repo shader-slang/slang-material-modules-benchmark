@@ -1,2 +1,2 @@
-Name the nightly jobs and post a Slack report at the end (#15246)
-d5f79c8b9098257c2603e73b29b74837acd7de27
+Turn off CPack in the weekly CMake options build; allow one run (#15248)
+b2aa36d5b95f8abaf4354de6c38e02a459620803
