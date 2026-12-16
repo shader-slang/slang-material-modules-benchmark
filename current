@@ -1,2 +1,2 @@
-Turn off CPack in the weekly CMake options build; allow one run (#15248)
-b2aa36d5b95f8abaf4354de6c38e02a459620803
+Fix the generated tests that fail in the nightly job and locally (#15250)
+22057e845e681aa05e3d6b4c607e4026dc3c583f
