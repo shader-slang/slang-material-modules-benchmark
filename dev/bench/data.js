@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797395434564,
+  "lastUpdate": 1797397832761,
   "repoUrl": "https://github.com/shader-slang/slang-material-modules-benchmark",
   "entries": {
     "Benchmark": [
@@ -157146,6 +157146,63 @@ window.BENCHMARK_DATA = {
           {
             "name": "precompilation : dxil",
             "value": 694.793125,
+            "unit": "milliseconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "SLANGWIN5$@nvidia.com",
+            "name": "unknown"
+          },
+          "committer": {
+            "email": "SLANGWIN5$@nvidia.com",
+            "name": "unknown"
+          },
+          "distinct": true,
+          "id": "a9772980fc96cbb238579ec59c324564e735ac64",
+          "message": "Explain the defer pass in terms of stacks of pending defers (#15217)\n\nhttps://github.com/shader-slang/slang/commit/57568405040a20cff1b433f092d7aa094acd7776",
+          "timestamp": "2026-12-15T21:10:11-08:00",
+          "tree_id": "ed1e64b7732b5f6014bf132015b71da54669a9a9",
+          "url": "https://github.com/shader-slang/slang-material-modules-benchmark/commit/a9772980fc96cbb238579ec59c324564e735ac64"
+        },
+        "date": 1797397820914,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "closesthit : mono : dxil",
+            "value": 1894.495625,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "anyhit : mono : dxil",
+            "value": 552.83375,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "shadow : mono : dxil",
+            "value": 551.274375,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "closesthit : module : dxil",
+            "value": 1864.630625,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "anyhit : module : dxil",
+            "value": 550.0256250000001,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "shadow : module : dxil",
+            "value": 550.82125,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "precompilation : dxil",
+            "value": 705.8568750000001,
             "unit": "milliseconds"
           }
         ]
