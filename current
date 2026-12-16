@@ -1,2 +1,2 @@
-Skip shader parameter layout passes for Torch (#14997)
-6f7b313fae21d951dfcb8b451a44a9041aa49a95
+Fix the weekly CMake options build on Windows and in glibc images (#15228)
+87364f96864181d024b8509eedb372cf6bb88619
