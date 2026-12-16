@@ -1,2 +1,2 @@
-Archive only the sccache object shards in the Linux CI caches (#15214)
-9be4078b0a1a51e19b081db58a3fffef592bf074
+Fix `?:` in global variable initializers and `&&`, `||`, `?:` in specialization constant defaults (#15104)
+0585a5665de0835901189374b3babc4ff277ab04
