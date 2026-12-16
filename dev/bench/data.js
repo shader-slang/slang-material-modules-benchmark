@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797397832761,
+  "lastUpdate": 1797399525279,
   "repoUrl": "https://github.com/shader-slang/slang-material-modules-benchmark",
   "entries": {
     "Benchmark": [
@@ -157203,6 +157203,63 @@ window.BENCHMARK_DATA = {
           {
             "name": "precompilation : dxil",
             "value": 705.8568750000001,
+            "unit": "milliseconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "SLANGWIN5$@nvidia.com",
+            "name": "unknown"
+          },
+          "committer": {
+            "email": "SLANGWIN5$@nvidia.com",
+            "name": "unknown"
+          },
+          "distinct": true,
+          "id": "d0ab824fdcfb22f0f820e784d171b377ad8e16ef",
+          "message": "Add [vk::invariant] to emit SPIR-V Invariant decoration (#15222)\n\nhttps://github.com/shader-slang/slang/commit/778c43403d98100d0faebc6063b6b789b666c293",
+          "timestamp": "2026-12-15T21:38:25-08:00",
+          "tree_id": "77125f40547a7206676670b14394f6474d850090",
+          "url": "https://github.com/shader-slang/slang-material-modules-benchmark/commit/d0ab824fdcfb22f0f820e784d171b377ad8e16ef"
+        },
+        "date": 1797399513267,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "closesthit : mono : dxil",
+            "value": 1873.6825000000001,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "anyhit : mono : dxil",
+            "value": 549.794375,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "shadow : mono : dxil",
+            "value": 550.85125,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "closesthit : module : dxil",
+            "value": 1856.5406249999999,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "anyhit : module : dxil",
+            "value": 551.32,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "shadow : module : dxil",
+            "value": 551.629375,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "precompilation : dxil",
+            "value": 704.3468750000001,
             "unit": "milliseconds"
           }
         ]
