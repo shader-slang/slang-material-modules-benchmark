@@ -1,2 +1,2 @@
-Skip the weekly slang-options job until it is tested (#15241)
-8cbd5c05c8fd2873a129bd5da0e6e430098ee5c8
+Expect the intentional leak in runtime-array-object-pointer (#15264)
+3e68cd487ef020efcf286c381b8f58948695c8b2
