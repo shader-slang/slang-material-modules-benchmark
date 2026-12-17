@@ -1,2 +1,2 @@
-Support descriptor heap loads for unsized buffers (#15148)
-7af430f804457bd1b181e20ebc8ab468bc97946a
+Look up builtin arithmetic interfaces by name (#15163)
+24b858e1716ac0e75d05e591d5d67fa80bb8713b
