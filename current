@@ -1,2 +1,2 @@
-Add `RuntimeArrayObject<T>`, a heap array for host containers (#15193)
-ea292707112e09425febc5a82f360404b3ed32da
+Allow converted indices when reading unsized structured buffers (#15149)
+dbda0b4f578fbd447cf4408b66f3d57646c63d69
