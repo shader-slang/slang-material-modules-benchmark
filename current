@@ -1,2 +1,2 @@
-Preserve Metal argument buffer types when pointers need no conversion (#15230)
-2c675bef85a5533b38f1ebd18e8efd31ec20dac7
+Name the CI jobs after their configuration and phase (#15252)
+ffb69851ec0fa6d5b60f53d2f4d4075219bc0cf6
