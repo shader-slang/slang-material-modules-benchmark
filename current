@@ -1,2 +1,2 @@
-Build Linux aarch64 in the CI container (#15249)
-3aa259b5675dd732bd2866897bf4c96e27bef6d6
+Preserve Metal argument buffer types when pointers need no conversion (#15230)
+2c675bef85a5533b38f1ebd18e8efd31ec20dac7
