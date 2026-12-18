@@ -1,2 +1,2 @@
-Add `IEnumerable<T>` and the loop `for (x in sequence)` (#15256)
-6eea8d2dd242d88ea11ab0cd3768fdc99b857d90
+Reuse EOF for bounded macro ranges (#15155)
+b657bfa7263315a1e9da6777027cfa59f603987e
