@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797552596380,
+  "lastUpdate": 1797559651712,
   "repoUrl": "https://github.com/shader-slang/slang-material-modules-benchmark",
   "entries": {
     "Benchmark": [
@@ -158286,6 +158286,63 @@ window.BENCHMARK_DATA = {
           {
             "name": "precompilation : dxil",
             "value": 666.2381250000001,
+            "unit": "milliseconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "SLANGWIN4$@nvidia.com",
+            "name": "unknown"
+          },
+          "committer": {
+            "email": "SLANGWIN4$@nvidia.com",
+            "name": "unknown"
+          },
+          "distinct": true,
+          "id": "f5c888d28143f3aaddbff387a695d3ec15a1de54",
+          "message": "Fix the dead LunarG Linux install link in CONTRIBUTING.md (#14577)\n\nhttps://github.com/shader-slang/slang/commit/22a5e1c79a596483eff1279d781f105259cadfac",
+          "timestamp": "2026-12-17T18:07:10-08:00",
+          "tree_id": "d146afbb09b51db36942ec38212b4566a617cae9",
+          "url": "https://github.com/shader-slang/slang-material-modules-benchmark/commit/f5c888d28143f3aaddbff387a695d3ec15a1de54"
+        },
+        "date": 1797559643082,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "closesthit : mono : dxil",
+            "value": 1816.041875,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "anyhit : mono : dxil",
+            "value": 531.7318750000001,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "shadow : mono : dxil",
+            "value": 531.8287499999999,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "closesthit : module : dxil",
+            "value": 1802.2287499999998,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "anyhit : module : dxil",
+            "value": 530.4925000000001,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "shadow : module : dxil",
+            "value": 530.9762499999999,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "precompilation : dxil",
+            "value": 669.9799999999999,
             "unit": "milliseconds"
           }
         ]
