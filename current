@@ -1,2 +1,2 @@
-Reject multisampled textures on the cpp target (#15290)
-68b07e84e732c747c46fbcbc9047694abeef8703
+Add `IEnumerable<T>` and the loop `for (x in sequence)` (#15256)
+6eea8d2dd242d88ea11ab0cd3768fdc99b857d90
