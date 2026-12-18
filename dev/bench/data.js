@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797564239433,
+  "lastUpdate": 1797565289090,
   "repoUrl": "https://github.com/shader-slang/slang-material-modules-benchmark",
   "entries": {
     "Benchmark": [
@@ -158457,6 +158457,63 @@ window.BENCHMARK_DATA = {
           {
             "name": "precompilation : dxil",
             "value": 662.393125,
+            "unit": "milliseconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "SLANGWIN5$@nvidia.com",
+            "name": "unknown"
+          },
+          "committer": {
+            "email": "SLANGWIN5$@nvidia.com",
+            "name": "unknown"
+          },
+          "distinct": true,
+          "id": "e6f1027e28aab12db4d706f2bcb20515465fb356",
+          "message": "Add half unary minus and Vector<half, N> operators to C++ prelude (#15281)\n\nhttps://github.com/shader-slang/slang/commit/8cdfb60969c0570e8f860be4d787e7a6dc445ece",
+          "timestamp": "2026-12-17T19:41:04-08:00",
+          "tree_id": "fbae2fe35bc393f40bd12a2ebe5682c015b257d4",
+          "url": "https://github.com/shader-slang/slang-material-modules-benchmark/commit/e6f1027e28aab12db4d706f2bcb20515465fb356"
+        },
+        "date": 1797565277759,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "closesthit : mono : dxil",
+            "value": 1864.718125,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "anyhit : mono : dxil",
+            "value": 535.240625,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "shadow : mono : dxil",
+            "value": 536.103125,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "closesthit : module : dxil",
+            "value": 1869.8400000000001,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "anyhit : module : dxil",
+            "value": 545.70625,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "shadow : module : dxil",
+            "value": 532.98,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "precompilation : dxil",
+            "value": 671.001875,
             "unit": "milliseconds"
           }
         ]
