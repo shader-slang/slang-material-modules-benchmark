@@ -1,2 +1,2 @@
-Make __isFloat true only for float; add __isFloatingPoint and __isDouble (#15297)
-d7f3205444444e58faa3ae665167f54426f931a2
+Add half unary minus and Vector<half, N> operators to C++ prelude (#15281)
+8cdfb60969c0570e8f860be4d787e7a6dc445ece
