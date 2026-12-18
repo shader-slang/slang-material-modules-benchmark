@@ -1,2 +1,2 @@
-Fix the dead LunarG Linux install link in CONTRIBUTING.md (#14577)
-22a5e1c79a596483eff1279d781f105259cadfac
+Defer buffer loads across debug instructions (#15287)
+83e26843e3081f390e79f5271c5124e0b1f41ca0
