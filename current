@@ -1,2 +1,2 @@
-Add half unary minus and Vector<half, N> operators to C++ prelude (#15281)
-8cdfb60969c0570e8f860be4d787e7a6dc445ece
+Reject multisampled textures on the cpp target (#15290)
+68b07e84e732c747c46fbcbc9047694abeef8703
