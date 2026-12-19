@@ -1,2 +1,2 @@
-Add `Dictionary<K, V>` and `IHashable` to the `collections` standard module (#15195)
-7e77f5d1bd5ea6798adf34929bf3670a85471fea
+[Metal] Add RayQuery CandidateProceduralPrimitiveNonOpaque lowering (#13609)
+c653184d2c4c2ad48985e7a64fe9443497467c76
