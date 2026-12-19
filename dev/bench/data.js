@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797651154420,
+  "lastUpdate": 1797662149786,
   "repoUrl": "https://github.com/shader-slang/slang-material-modules-benchmark",
   "entries": {
     "Benchmark": [
@@ -158799,6 +158799,63 @@ window.BENCHMARK_DATA = {
           {
             "name": "precompilation : dxil",
             "value": 1138.0268750000002,
+            "unit": "milliseconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "SLANGWIN10X64-1$@nvidia.com",
+            "name": "unknown"
+          },
+          "committer": {
+            "email": "SLANGWIN10X64-1$@nvidia.com",
+            "name": "unknown"
+          },
+          "distinct": true,
+          "id": "fdd722905e4047e28443bf27e7cced51a2957afd",
+          "message": "[Metal] Add RayQuery CandidateProceduralPrimitiveNonOpaque lowering (#13609)\n\nhttps://github.com/shader-slang/slang/commit/c653184d2c4c2ad48985e7a64fe9443497467c76",
+          "timestamp": "2026-12-18T22:35:19-08:00",
+          "tree_id": "2490e1fce193a7a84fcf74be7100db96fc5f9aae",
+          "url": "https://github.com/shader-slang/slang-material-modules-benchmark/commit/fdd722905e4047e28443bf27e7cced51a2957afd"
+        },
+        "date": 1797662133755,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "closesthit : mono : dxil",
+            "value": 3328.8762500000003,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "anyhit : mono : dxil",
+            "value": 902.9724999999999,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "shadow : mono : dxil",
+            "value": 881.574375,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "closesthit : module : dxil",
+            "value": 3088.2231250000004,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "anyhit : module : dxil",
+            "value": 872.6756249999999,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "shadow : module : dxil",
+            "value": 878.393125,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "precompilation : dxil",
+            "value": 1129.2375,
             "unit": "milliseconds"
           }
         ]
