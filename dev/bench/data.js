@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797645916704,
+  "lastUpdate": 1797651154420,
   "repoUrl": "https://github.com/shader-slang/slang-material-modules-benchmark",
   "entries": {
     "Benchmark": [
@@ -158742,6 +158742,63 @@ window.BENCHMARK_DATA = {
           {
             "name": "precompilation : dxil",
             "value": 670.4049999999999,
+            "unit": "milliseconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "SLANGWIN10X64-1$@nvidia.com",
+            "name": "unknown"
+          },
+          "committer": {
+            "email": "SLANGWIN10X64-1$@nvidia.com",
+            "name": "unknown"
+          },
+          "distinct": true,
+          "id": "1bc270c56fd552dddb43df5092a99184c620005f",
+          "message": "Add `Dictionary<K, V>` and `IHashable` to the `collections` standard module (#15195)\n\nhttps://github.com/shader-slang/slang/commit/7e77f5d1bd5ea6798adf34929bf3670a85471fea",
+          "timestamp": "2026-12-18T19:32:10-08:00",
+          "tree_id": "e968a95f5399590f31b67d2efd04f0e1d7ebcd26",
+          "url": "https://github.com/shader-slang/slang-material-modules-benchmark/commit/1bc270c56fd552dddb43df5092a99184c620005f"
+        },
+        "date": 1797651143159,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "closesthit : mono : dxil",
+            "value": 3110.9087499999996,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "anyhit : mono : dxil",
+            "value": 884.625,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "shadow : mono : dxil",
+            "value": 896.6093749999999,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "closesthit : module : dxil",
+            "value": 3116.891875,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "anyhit : module : dxil",
+            "value": 913.359375,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "shadow : module : dxil",
+            "value": 915.2349999999998,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "precompilation : dxil",
+            "value": 1138.0268750000002,
             "unit": "milliseconds"
           }
         ]
