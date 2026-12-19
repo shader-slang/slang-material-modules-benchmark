@@ -1,2 +1,2 @@
-Reuse EOF for bounded macro ranges (#15155)
-b657bfa7263315a1e9da6777027cfa59f603987e
+Represent String as a counted array of bytes on host targets (#15263)
+2ae75a061c252c2d5f7e936aa23e51557f48c8fb
