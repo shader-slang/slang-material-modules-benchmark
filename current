@@ -1,2 +1,2 @@
-[Metal] Add RayQuery CandidateProceduralPrimitiveNonOpaque lowering (#13609)
-c653184d2c4c2ad48985e7a64fe9443497467c76
+Look up interned names by borrowed spelling (#15156)
+1b2fae8b08db25bf11f6c51d3d51a0ba1612a40c
