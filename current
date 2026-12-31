@@ -1,2 +1,2 @@
-Look up interned names by borrowed spelling (#15156)
-1b2fae8b08db25bf11f6c51d3d51a0ba1612a40c
+Fix the stack overflow for a varying pointer to a struct that points to itself (#15393)
+ab87877366f50463ebd0f2b7fdef275970d508f6
