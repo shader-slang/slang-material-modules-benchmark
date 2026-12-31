@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798701316841,
+  "lastUpdate": 1798712519770,
   "repoUrl": "https://github.com/shader-slang/slang-material-modules-benchmark",
   "entries": {
     "Benchmark": [
@@ -158970,6 +158970,63 @@ window.BENCHMARK_DATA = {
           {
             "name": "precompilation : dxil",
             "value": 1125.57625,
+            "unit": "milliseconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "SLANGWIN5$@nvidia.com",
+            "name": "unknown"
+          },
+          "committer": {
+            "email": "SLANGWIN5$@nvidia.com",
+            "name": "unknown"
+          },
+          "distinct": true,
+          "id": "e984fea1fff0eefe17db7f895f5bb5dcf48ad4f7",
+          "message": "Fix SPIR-V crash when preserving a push constant with a pointer (#15396)\n\nhttps://github.com/shader-slang/slang/commit/7175ab88ca94053f8d7d7f1cb76eaa12872c3ac8",
+          "timestamp": "2026-12-31T02:21:43-08:00",
+          "tree_id": "25a58695708221716295a9855a7521050f73ead0",
+          "url": "https://github.com/shader-slang/slang-material-modules-benchmark/commit/e984fea1fff0eefe17db7f895f5bb5dcf48ad4f7"
+        },
+        "date": 1798712512983,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "closesthit : mono : dxil",
+            "value": 1842.21375,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "anyhit : mono : dxil",
+            "value": 540.99875,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "shadow : mono : dxil",
+            "value": 539.689375,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "closesthit : module : dxil",
+            "value": 1847.0668750000002,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "anyhit : module : dxil",
+            "value": 537.29,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "shadow : module : dxil",
+            "value": 539.851875,
+            "unit": "milliseconds"
+          },
+          {
+            "name": "precompilation : dxil",
+            "value": 676.2006250000001,
             "unit": "milliseconds"
           }
         ]
