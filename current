@@ -1,2 +1,2 @@
-Fix the stack overflow for a varying pointer to a struct that points to itself (#15393)
-ab87877366f50463ebd0f2b7fdef275970d508f6
+Fix SPIR-V crash when preserving a push constant with a pointer (#15396)
+7175ab88ca94053f8d7d7f1cb76eaa12872c3ac8
