@@ -1,2 +1,2 @@
-Fix SPIR-V crash when preserving a push constant with a pointer (#15396)
-7175ab88ca94053f8d7d7f1cb76eaa12872c3ac8
+Emit executables and shared libraries with the LLVM backend (#15334)
+8fd8977fa418722d492879021fa120bc8205c3fc
