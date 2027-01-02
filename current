@@ -1,2 +1,2 @@
-Emit executables and shared libraries with the LLVM backend (#15334)
-8fd8977fa418722d492879021fa120bc8205c3fc
+Add the cpu_host_llvm target atom and the cpu_host alias (#15341)
+3fc19e0813231ba6c097f408a96a4703f6366420
